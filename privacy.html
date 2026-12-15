@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<title>Birdy: Privacy Policy</title>
+<style>
+  :root {
+    --accent: #ffb04a; --bg: #000; --card: #1c1c1e; --label: #fff;
+    --secondary: rgba(235, 235, 245, 0.6); --separator: rgba(84, 84, 88, 0.65); --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--label);
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 640px; margin: 0 auto;
+    padding: calc(env(safe-area-inset-top, 0px) + 32px) calc(env(safe-area-inset-right, 0px) + 20px)
+             calc(env(safe-area-inset-bottom, 0px) + 48px) calc(env(safe-area-inset-left, 0px) + 20px);
+  }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 700; margin: 0 0 6px; letter-spacing: 0.2px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 32px 0 10px; }
+  p, li { color: var(--label); }
+  .meta { color: var(--secondary); font-size: 15px; margin: 0 0 24px; }
+  .card { background: var(--card); border-radius: var(--radius); padding: 14px 16px; margin: 12px 0; }
+  .card h3 { font-size: 17px; font-weight: 600; margin: 0 0 6px; }
+  .card p { margin: 6px 0 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { color: var(--secondary); font-size: 15px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 0.5px solid var(--separator); color: var(--secondary); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Birdy for iPhone, on the App Store as Birdy Offline Player · Last updated 15 December 2026</p>
+
+  <p>Birdy downloads videos through your own cloud download accounts and plays them offline. This page says what
+  the app keeps, what it sends, and to whom. In short: Birdy has no accounts, its developer runs no server that
+  receives your data, and there is no analytics or tracking.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li><strong>Your keys and tokens</strong> (Anthropic, Real-Debrid, Torbox) are kept in the iOS Keychain, on
+      this device only. They are not included in backups and are never sent to the developer.</li>
+    <li><strong>Your settings, your list of addons, your downloads and watch progress, the shows you follow</strong>
+      and the downloaded files themselves are stored in the app on your device. If you add a configured addon,
+      its address can contain your debrid key; the address, with any key inside it, is stored with the app's
+      settings on the device and is included in device backups.</li>
+    <li><strong>Assistant conversations</strong> are kept only while the app is running, and cleared when you
+      start a new chat or the app is closed.</li>
+  </ul>
+
+  <h2>What is sent, and to whom</h2>
+  <p>Birdy talks directly to the services you set up. Each of them handles what it receives under its own privacy
+  policy.</p>
+
+  <div class="card">
+    <h3>Anthropic (the assistant), only after you allow it</h3>
+    <p>The assistant is optional and uses Claude, an AI model made by Anthropic. Before the first message, Birdy
+    asks your permission. Only if you tap Allow does it send Anthropic:</p>
+    <ul>
+      <li>your messages to the assistant;</li>
+      <li>what the assistant looks up in Birdy to answer you: your library and downloads (names, sizes, progress,
+        whether you have watched them), the shows you follow, your Real-Debrid account name, plan and expiry date,
+        and search and stream results from your addons;</li>
+      <li>your download preferences (such as preferred quality, largest file and subtitle languages) and today's
+        date. The free space on your device is never sent.</li>
+    </ul>
+    <p>It goes straight from your device to Anthropic with your own API key, and is billed to that key. You can
+    withdraw permission at any time in Settings › Assistant; nothing more is sent after that. See
+    <a href="https://www.anthropic.com/legal/privacy" rel="noreferrer">Anthropic's privacy policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <h3>Real-Debrid and Torbox</h3>
+    <p>With the token you enter, Birdy asks these services for your account details and sends them the links and
+    magnet links you add or choose, so they can turn them into downloads. If you turn on the Real-Debrid inbox,
+    Birdy also reads your Real-Debrid download history. Files are downloaded from their servers.</p>
+  </div>
+
+  <div class="card">
+    <h3>Addons you install</h3>
+    <p>Stremio addons supply catalogues, details, sources and subtitles. Birdy asks the addons you have installed
+    about what you browse and search for: the search words and the IDs of titles and episodes (for example IMDb
+    IDs). Artwork is loaded from the addresses the addons give. Birdy comes with Stremio's Cinemeta addon for
+    titles and artwork; any other addon is one you chose to add.</p>
+    <p>An addon's setup page opens inside Birdy. Anything you type there goes to that addon's website, and the page
+    keeps no cookies or storage after you close it. Birdy copies your Real-Debrid key for you to paste only when
+    you ask it to.</p>
+  </div>
+
+  <div class="card">
+    <h3>OpenSubtitles</h3>
+    <p>To find subtitles, Birdy asks the OpenSubtitles addon for the title or episode ID, and the video's file name
+    and size so the best-matching subtitles come first. Subtitle files are downloaded from the addresses it gives.</p>
+  </div>
+
+  <div class="card">
+    <h3>Direct links</h3>
+    <p>When you add a direct download link, the file is downloaded from the site in that link.</p>
+  </div>
+
+  <div class="card">
+    <h3>Birdy on the web (optional)</h3>
+    <p>Birdy Offline Player on the App Store does not offer this yet; this part applies only once it does. If you link the app to Birdy on the web, the server that hosts the web app keeps the download requests you
+    send from the web, and their progress, so the app can pick them up: the title, its poster address, the title
+    and episode IDs, the sources to try and how far the download got. No keys or tokens are stored there, and
+    addresses are not logged. The link is a random secret known only to your linked app and browser.</p>
+    <p>Each request is deleted 14 days after its last update at the latest. Tapping Unlink in Birdy on the web
+    deletes all of them at once. Unlinking in the app makes the app forget the link; anything left on the server
+    is then deleted after those 14 days. Nothing is stored there if you never link.</p>
+  </div>
+
+  <h2>What is not collected</h2>
+  <ul>
+    <li>No analytics, advertising, advertising identifiers or tracking of any kind.</li>
+    <li>No crash reporting by the developer. If you choose to share analytics with app developers in your device's
+      settings, Apple may pass crash reports to the developer; that is controlled by you and Apple.</li>
+    <li>Birdy does not sell or share your data, and does not combine it with data from other sources.</li>
+  </ul>
+
+  <h2>Your choices and deleting your data</h2>
+  <ul>
+    <li>Withdraw the assistant's permission in Settings › Assistant.</li>
+    <li>Clear a key or token by emptying its field in Settings. You can also revoke keys at each service
+      (Anthropic, Real-Debrid, Torbox) at any time.</li>
+    <li>Remove an addon by swiping it away in Settings.</li>
+    <li>Unlink Birdy on the web in Settings, and in the web app.</li>
+    <li>Deleting the app deletes its data on the device. To be sure no key is left in the Keychain, clear the key
+      fields first.</li>
+    <li>For data held by Anthropic, Real-Debrid, Torbox or an addon, see that service's own policy.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Birdy is not directed at children and does not knowingly collect information from them.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version is posted on this page with a new date. If what the assistant sends
+  changes, the app asks for your permission again.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: see the <a href="support.html">support page</a>.</p>
+
+  <footer>Birdy · <a href="support.html">Support</a></footer>
+</main>
+</body>
+</html>

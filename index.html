@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<title>Birdy</title>
+<style>
+  :root {
+    --accent: #ffb04a; --bg: #000; --card: #1c1c1e; --label: #fff;
+    --secondary: rgba(235, 235, 245, 0.6); --separator: rgba(84, 84, 88, 0.65); --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--label);
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 640px; margin: 0 auto;
+    padding: calc(env(safe-area-inset-top, 0px) + 32px) calc(env(safe-area-inset-right, 0px) + 20px)
+             calc(env(safe-area-inset-bottom, 0px) + 48px) calc(env(safe-area-inset-left, 0px) + 20px);
+  }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 700; margin: 0 0 6px; letter-spacing: 0.2px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 32px 0 10px; }
+  .meta { color: var(--secondary); font-size: 15px; margin: 0 0 24px; }
+  .card { background: var(--card); border-radius: var(--radius); padding: 14px 16px; margin: 12px 0; }
+  .card h3 { font-size: 17px; font-weight: 600; margin: 0 0 6px; }
+  .card p { margin: 6px 0 0; }
+  .contact { font-size: 20px; font-weight: 600; word-break: break-all; }
+  .placeholder { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { color: var(--secondary); font-size: 15px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 0.5px solid var(--separator); color: var(--secondary); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Birdy</h1>
+  <p class="meta">For iPhone, on the App Store as Birdy Offline Player</p>
+  <p>Birdy downloads videos through your own Real-Debrid or Torbox account and plays them offline, with an optional
+  assistant that uses your own Anthropic API key.</p>
+  <div class="card"><p><a href="support.html">Support</a></p><p><a href="privacy.html">Privacy Policy</a></p></div>
+</main>
+</body>
+</html>
