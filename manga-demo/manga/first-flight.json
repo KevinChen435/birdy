@@ -1,0 +1,31 @@
+{
+ "manga": {
+  "authors": [
+   "Birdy"
+  ],
+  "chapters": [
+   {
+    "date": 1797811200,
+    "id": "first-flight-2",
+    "language": "en",
+    "number": 2,
+    "title": "The sky"
+   },
+   {
+    "date": 1797206400,
+    "id": "first-flight-1",
+    "language": "en",
+    "number": 1,
+    "title": "The branch"
+   }
+  ],
+  "cover": "https://kevinchen435.github.io/birdy/manga-demo/images/001.jpg",
+  "description": "A small bird, a high branch and a leaf that isn't scared.",
+  "id": "first-flight",
+  "status": "completed",
+  "tags": [
+   "Original"
+  ],
+  "title": "First Flight"
+ }
+}

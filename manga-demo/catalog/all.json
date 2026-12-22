@@ -1,0 +1,10 @@
+{
+ "manga": [
+  {
+   "cover": "https://kevinchen435.github.io/birdy/manga-demo/images/001.jpg",
+   "id": "first-flight",
+   "subtitle": "2 chapters",
+   "title": "First Flight"
+  }
+ ]
+}

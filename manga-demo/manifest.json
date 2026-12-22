@@ -1,0 +1,16 @@
+{
+ "catalogs": [
+  {
+   "id": "all",
+   "name": "All"
+  }
+ ],
+ "description": "One short original comic, for trying Birdy Manga.",
+ "id": "birdy.demo",
+ "languages": [
+  "en"
+ ],
+ "name": "Birdy Demo",
+ "search": false,
+ "version": "1.0.0"
+}
