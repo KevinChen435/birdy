@@ -1,0 +1,13 @@
+{
+  "streams" : [
+    {
+      "behaviorHints" : {
+        "filename" : "little-bird-1.mp4",
+        "videoSize" : 1264350
+      },
+      "name" : "Birdy Demo",
+      "title" : "MP4, made for the app",
+      "url" : "https://kevinchen435.github.io/birdy/video-demo/files/little-bird-1.mp4"
+    }
+  ]
+}

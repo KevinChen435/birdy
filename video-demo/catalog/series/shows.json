@@ -1,0 +1,12 @@
+{
+  "metas" : [
+    {
+      "description" : "The same day in two very short episodes. Made for Birdy Offline Player.",
+      "id" : "birdydemo-show",
+      "name" : "Little Bird",
+      "poster" : "https://kevinchen435.github.io/birdy/video-demo/images/show.jpg",
+      "releaseInfo" : "2026",
+      "type" : "series"
+    }
+  ]
+}

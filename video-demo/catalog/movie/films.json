@@ -1,0 +1,12 @@
+{
+  "metas" : [
+    {
+      "description" : "24 seconds, from sunrise to bedtime. Drawn and scored for Birdy Offline Player.",
+      "id" : "birdydemo-film",
+      "name" : "Birdy's Day",
+      "poster" : "https://kevinchen435.github.io/birdy/video-demo/images/film.jpg",
+      "releaseInfo" : "2026",
+      "type" : "movie"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "streams" : [
+    {
+      "behaviorHints" : {
+        "filename" : "birdy-sample.mp4",
+        "videoSize" : 2670067
+      },
+      "name" : "Birdy Demo",
+      "subtitles" : [
+        {
+          "id" : "en",
+          "lang" : "eng",
+          "url" : "https://kevinchen435.github.io/birdy/video-demo/files/birdy-sample.srt"
+        }
+      ],
+      "title" : "MP4, made for the app",
+      "url" : "https://kevinchen435.github.io/birdy/video-demo/files/birdy-sample.mp4"
+    }
+  ]
+}

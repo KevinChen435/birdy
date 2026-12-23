@@ -1,0 +1,29 @@
+1
+00:00:01,000 --> 00:00:04,000
+This is the sample video of Birdy Player.
+
+2
+00:00:04,500 --> 00:00:07,500
+The sun is up, and so is the bird.
+
+3
+00:00:08,000 --> 00:00:11,000
+These words come from a subtitle file
+next to the video.
+
+4
+00:00:11,500 --> 00:00:14,500
+Change their size and timing
+in the subtitle menu.
+
+5
+00:00:15,000 --> 00:00:18,000
+The stars are coming out.
+
+6
+00:00:18,500 --> 00:00:21,000
+There are two sound tracks to choose from.
+
+7
+00:00:21,500 --> 00:00:23,800
+Good night, little bird.
