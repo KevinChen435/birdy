@@ -40,69 +40,64 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Birdy Manga for iPhone and iPad. Last updated 22 December 2026.</p>
-  <div class="card"><p>Birdy Manga from the App Store collects no data and sends none. It has no account, no ads, no analytics and no tracking, and makes no network connections.</p></div>
-  <p class="note">Test versions from TestFlight can do more. They have <a href="#testflight">their own section</a> below.</p>
+  <p class="meta">Birdy Manga for iPhone and iPad. Last updated 23 December 2026.</p>
+  <div class="card"><p>Birdy Manga has no account with us, no ads, no analytics and no tracking. Nothing is sent to its developer.
+  It connects to the internet only if you connect a comic server or use the assistant.</p></div>
+  <p class="note">Version 1.0 from the App Store has neither, and makes no network connections. Everything below about servers,
+  downloads and the assistant is for version 1.1 and later, and for test versions from TestFlight. Test versions can also use source
+  links; what is said about servers applies to those too.</p>
 
   <h2>What stays on your device</h2>
   <ul>
-    <li>The files you import. The app keeps its own copy of their pages.</li>
-    <li>Your library, categories, reading history and progress, and settings.</li>
-  </ul>
-  <p>Nobody else can see these, including the developer. Backups of your device (iCloud or a computer) include them.</p>
-  <p>A backup file you export from Settings holds your library, categories, read marks and reading progress, including
-  titles you cleared from the history list. It has no pages. You choose where it is saved.</p>
-
-  <h2>What is not collected</h2>
-  <p>Nothing is collected by the app. If you chose in iOS settings to share analytics with app developers, Apple may pass on
-  crash reports. Face ID and Touch ID are handled by iOS; the app only learns whether the check succeeded. The links to
-  this page and to Support open in your browser.</p>
-
-  <h2>Deleting your data</h2>
-  <p>Removing a title in Library deletes its imported pages. Clearing the history hides the list but keeps read marks and
-  progress. Deleting the app deletes everything it keeps on the device.</p>
-
-  <h2 id="testflight">Test versions on TestFlight</h2>
-  <p>This section is only for people invited to test Birdy Manga with Apple's TestFlight app. Test versions can also have
-  sources you add by link and an assistant. They have no ads, analytics or tracking of their own either, and nothing in
-  them is sent to the developer. TestFlight itself is run by Apple, which shares crash reports, usage information and
-  the feedback you send with the developer.</p>
-  <h3>Also kept on your device</h3>
-  <ul>
-    <li>Chapters you downloaded.</li>
-    <li>Your source links and your Anthropic API key, kept in the Keychain on this device only.</li>
-    <li>Copies of covers and pages you viewed from a source, also when you read incognito. iOS may clear them.</li>
-    <li>Cookies, if a source or image server sets any. They are only sent back to the server that set them.</li>
+    <li>Your library, categories, reading history and progress, settings, imported files and downloaded chapters.</li>
+    <li>The addresses of your servers, your user names and passwords for them, and your Anthropic API key, kept in the Keychain on
+    this device only. The assistant never gets a server password.</li>
+    <li>Copies of covers and pages you viewed from a server, also when you read incognito. iOS may clear them.</li>
+    <li>Cookies, if a server sets any. They are only sent back to the server that set them.</li>
     <li>The assistant conversation, kept in memory only. It is gone when you tap New chat or the app closes.</li>
   </ul>
-  <p>Backups of your device also include the names and websites of your sources and your list of downloads. Chapters
-  downloaded from a source are left out. A backup file you export also has cover addresses, but no source links or keys.</p>
-  <h3>Sources you add</h3>
-  <p>If you add a source by link, the app asks it for lists, titles, chapters and pages, and sends it the words you
-  search for. When you open the app it also asks the sources of your library titles about new chapters, at most every
-  3 hours, or after 15 minutes if most titles could not be refreshed. Images load from the addresses the source gives,
-  which may be on other servers. As with any website, these servers see your IP address. Incognito reading does not hide
-  you from them. Each source has its own privacy practices.</p>
+  <p>Backups of your device (iCloud or a computer) include your library, history, settings, the names and websites of your
+  servers, your list of downloads and imported files. Chapters downloaded from a server are left out.</p>
+  <p>A backup file you export from Settings holds your library, categories, cover addresses, read marks and reading progress,
+  including titles you cleared from the history list. It has no logins, keys or pages. You choose where it is saved.</p>
+
+  <h2>What is sent, and to whom</h2>
+  <h3>Comic servers you connect</h3>
+  <p>The app comes with no servers. If you connect one, such as your own Komga server or an OPDS catalogue, the app sends it your
+  login and asks it for lists, titles, chapters and pages, and sends it the words you search for. When you open the app it also asks
+  about new chapters for the titles in your library, at most every 3 hours, or after 15 minutes if most titles could not be
+  refreshed. As with any website, the server sees your IP address. Incognito reading does not hide you from it. Each server has its
+  own privacy practices.</p>
   <h3>Anthropic, if you use the assistant</h3>
-  <p>The assistant is optional. It is Claude, an AI model made by Anthropic, used with your own Anthropic API key and
-  billed to that key. Before the first message the app shows what is sent and asks for your permission. If you allow
-  it, these go from your device straight to Anthropic:</p>
+  <p>The assistant is optional. It is Claude, an AI model made by Anthropic, used with your own Anthropic API key and billed to that
+  key. Before the first message the app shows what is sent and asks for your permission. If you allow it, these go from your device
+  straight to Anthropic:</p>
   <ul>
-    <li>Your messages to the assistant.</li>
-    <li>Your library: titles (including the names of files you imported), categories, what you have read, where you
-    stopped and when.</li>
-    <li>The names and websites of your sources (never the full link), and the titles, chapter lists, covers and pages it
-    looks up in them.</li>
-    <li>Your downloads and the space they use, and today's date.</li>
-    <li>Pages of files you imported, only if you turn on "Let it see pages of imported files".</li>
+        <li>Your messages to the assistant.</li>
+    <li>Your library: titles (including the names of files you imported), categories, what you've read, where you stopped and when.</li>
+    <li>The names and kinds of your sources and the server they're on (such as 192.168.1.20, never the full link), the names of their catalogs and libraries, how many titles they have, and the titles, chapter lists, covers and pages it looks up in them.</li>
+    <li>Whether a source you connect can be reached and accepts your login, and if not, why. The user name and password you type in the Connect form are never sent.</li>
+    <li>Your downloads: which chapters are saved, waiting or failed and why, and the space they use. Also today's date.</li>
+    <li>Whether you agreed when the app asks before it removes a source or deletes or cancels downloads.</li>
+    <li>Pages of files you imported, only if you turn that on in Settings.</li>
   </ul>
-  <p>What you read incognito is not saved, so it is not sent. How much free space your device has is never sent. You can
-  withdraw permission in Settings › Assistant. Anthropic handles what it receives under
-  <a href="https://www.anthropic.com/legal/privacy">its own privacy policy</a>.</p>
-  <h3>Deleting it</h3>
-  <p>Remove chapters in Downloads, and sources and your key in Settings. Keychain items can remain after an app is deleted
-  or replaced by the App Store version, which does not use them, so remove your key and sources in the test version
-  first. For data held by Anthropic or a source, ask them.</p>
+  <p>What you read incognito is not saved, so it is not sent. How much free space your device has is never sent. You can withdraw
+  permission in Settings › Assistant; the assistant then sends nothing more. Anthropic handles what it receives, including how long it
+  keeps it, under <a href="https://www.anthropic.com/legal/privacy">its own privacy policy</a>. Its
+  <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a> say it may not train models on what is sent with an
+  API key, and it says it normally deletes that within 30 days; some of it can be kept longer, for example when it is flagged for misuse
+  or the law requires it.</p>
+
+  <h2>What is not collected</h2>
+  <p>There are no analytics, advertising identifiers or tracking. If you chose in iOS settings to share analytics with app
+  developers, Apple may pass on crash reports; for test versions, TestFlight also passes on usage information and your feedback.
+  Face ID and Touch ID are handled by iOS; the app only learns whether the check succeeded.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Remove titles in Library, chapters in Downloads, and servers and your key in Settings, or ask the assistant to delete chapters
+  or remove a server: the app asks you first. Clearing the history hides the list but keeps read marks and progress. Deleting the app
+  deletes its files. Keychain items can remain after an app is deleted, so remove your key and servers in Settings first. To have data
+  held by Anthropic or a server deleted, ask them.</p>
 
   <h2>Children</h2>
   <p>The app is not directed at children and does not knowingly collect information from them.</p>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:birdy:demo:opds.xml</id>
+  <title>Birdy Demo</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <author><name>Birdy</name></author>
+  <link rel="self" href="https://kevinchen435.github.io/birdy/demo/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="start" href="https://kevinchen435.github.io/birdy/demo/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <title>First Flight</title>
+    <id>urn:birdy:demo:first-flight</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <content type="text">A small bird, a high branch and a leaf that isn't scared. Drawn for Birdy Manga.</content>
+    <link rel="http://opds-spec.org/image" href="https://kevinchen435.github.io/birdy/demo/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://kevinchen435.github.io/birdy/demo/cover.jpg" type="image/jpeg"/>
+    <link rel="subsection" href="https://kevinchen435.github.io/birdy/demo/first-flight.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  </entry>
+</feed>
