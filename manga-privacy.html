@@ -42,15 +42,15 @@
   <h1>Privacy Policy</h1>
   <p class="meta">Birdy Manga for iPhone and iPad. Last updated 23 December 2026.</p>
   <div class="card"><p>Birdy Manga has no account with us, no ads, no analytics and no tracking. Nothing is sent to its developer.
-  It connects to the internet only if you connect a comic server or use the assistant.</p></div>
+  It connects to the internet only if you add a source or use the assistant.</p></div>
   <p class="note">Version 1.0 from the App Store has neither, and makes no network connections. Everything below about servers,
-  downloads and the assistant is for version 1.1 and later, and for test versions from TestFlight. Test versions can also use source
-  links; what is said about servers applies to those too.</p>
+  downloads and the assistant is for version 1.1 and later, and for test versions from TestFlight. What is said about servers
+  applies to every source you add, also one you add by its link.</p>
 
   <h2>What stays on your device</h2>
   <ul>
     <li>Your library, categories, reading history and progress, settings, imported files and downloaded chapters.</li>
-    <li>The addresses of your servers, your user names and passwords for them, and your Anthropic API key, kept in the Keychain on
+    <li>The addresses of your servers and source links, your user names and passwords for them, and your Anthropic API key, kept in the Keychain on
     this device only. The assistant never gets a server password.</li>
     <li>Copies of covers and pages you viewed from a server, also when you read incognito. iOS may clear them.</li>
     <li>Cookies, if a server sets any. They are only sent back to the server that set them.</li>
@@ -63,11 +63,12 @@
 
   <h2>What is sent, and to whom</h2>
   <h3>Comic servers you connect</h3>
-  <p>The app comes with no servers. If you connect one, such as your own Komga server or an OPDS catalogue, the app sends it your
-  login and asks it for lists, titles, chapters and pages, and sends it the words you search for. When you open the app it also asks
+  <p>The app comes with no servers and no sources. If you add one, such as your own Komga server, an OPDS catalogue or a source
+  link, the app sends it your login, if it has one, and asks it for lists, titles, chapters and pages, and sends it the words you search for. When you open the app it also asks
   about new chapters for the titles in your library, at most every 3 hours, or after 15 minutes if most titles could not be
   refreshed. As with any website, the server sees your IP address. Incognito reading does not hide you from it. Each server has its
-  own privacy practices.</p>
+  own privacy practices. A source can also list pages and covers that are kept on other websites; the app then loads those pictures
+  from there. If you add a link to a list of sources, the app reads that list and asks each source in it for its description.</p>
   <h3>Anthropic, if you use the assistant</h3>
   <p>The assistant is optional. It is Claude, an AI model made by Anthropic, used with your own Anthropic API key and billed to that
   key. Before the first message the app shows what is sent and asks for your permission. If you allow it, these go from your device
