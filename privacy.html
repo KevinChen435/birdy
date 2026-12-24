@@ -80,10 +80,8 @@
 
   <div class="card">
     <h3>Real-Debrid (optional)</h3>
-    <p>A download service you can have your own account with. Birdy contacts it only if you sign in from Settings. You do that on
-    Real-Debrid's own website, with a code Birdy shows you; Birdy never sees your password. Real-Debrid then gives Birdy a token
-    for your account. It is sent to Real-Debrid with each request and to nobody else, and Birdy renews it there from time to
-    time. Birdy then:</p>
+    <p>A download service you can have your own account with. Birdy contacts it only if you enter your API token, which is sent
+    to Real-Debrid with each request and to nobody else. Birdy never asks for your password. Birdy then:</p>
     <ul>
       <li>asks for your account details, to show your name, plan and days left;</li>
       <li>reads the list of finished torrents in your account, the files Real-Debrid has already fetched for you, when you
@@ -122,7 +120,7 @@
 
   <div class="card">
     <h3>Direct links</h3>
-    <p>When you add a direct link, the file is downloaded or streamed from the site in that link. If you signed in to Real-Debrid, see above for when the link goes to Real-Debrid first.</p>
+    <p>When you add a direct link, the file is downloaded or streamed from the site in that link. If you entered a Real-Debrid token, see above for when the link goes to Real-Debrid first.</p>
   </div>
 
   <div class="card">
@@ -164,13 +162,13 @@
   <h2>Your choices and deleting your data</h2>
   <ul>
     <li>Withdraw the assistant's permission in Settings › Assistant.</li>
-    <li>Clear a key or token by emptying its field in Settings, and sign out of Real-Debrid there. You can also revoke
-      Birdy's access at each service (Anthropic, Real-Debrid, Torbox) at any time.</li>
+    <li>Clear a key or token by emptying its field in Settings. You can also revoke keys at each service
+      (Anthropic, Real-Debrid, Torbox) at any time.</li>
     <li>Remove a source by swiping it away in Settings.</li>
     <li>Delete videos in Downloads.</li>
     <li>Deleting the app deletes its files and settings on the device. iOS can keep Keychain entries after an app is
       deleted, and Birdy would find them again if you reinstall it. To be sure no key is left, first clear the key
-      fields, sign out of Real-Debrid and remove the sources you added in Settings.</li>
+      fields and remove the sources you added in Settings.</li>
     <li>The developer holds no data of yours. For data held by Anthropic, Real-Debrid, Torbox or a source, see that service's
       own policy, or ask it to delete the data.</li>
   </ul>
@@ -179,7 +177,6 @@
   <p>A few people the developer invited have this edition through TestFlight. Everything above is true for it as well, with these
   differences. It calls sources addons.</p>
   <ul>
-    <li><strong>Real-Debrid.</strong> You paste your API token in Settings instead of signing in with a code.</li>
     <li><strong>Addons on the first launch.</strong> It comes with some Stremio addons already installed. They are listed in
       Settings › Addons, and Birdy asks them in the same way as the ones you add.</li>
     <li><strong>Subtitles.</strong> One of them is the OpenSubtitles addon. What is sent to find subtitles goes to it and
