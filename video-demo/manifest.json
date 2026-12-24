@@ -11,7 +11,7 @@
       "type" : "series"
     }
   ],
-  "description" : "One short film and one short show, made for trying Birdy Offline Player.",
+  "description" : "One short film and one short show, made by us for trying our apps.",
   "id" : "birdy.demo.video",
   "idPrefixes" : [
     "birdydemo-"
