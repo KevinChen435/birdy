@@ -45,7 +45,8 @@
   It connects to the internet only if you add a source or use the assistant.</p></div>
   <p class="note">Version 1.0 from the App Store has neither, and makes no network connections. Everything below about servers,
   downloads and the assistant is for version 1.1 and later, and for test versions from TestFlight. What is said about servers
-  applies to every source you add, also one you add by its link.</p>
+  applies to every source you add, also one you add by its link. Pictures can be attached to a message for the assistant in
+  version 1.2 and later.</p>
 
   <h2>What stays on your device</h2>
   <ul>
@@ -54,7 +55,7 @@
     this device only. The assistant never gets a server password.</li>
     <li>Copies of covers and pages you viewed from a server, also when you read incognito. iOS may clear them.</li>
     <li>Cookies, if a server sets any. They are only sent back to the server that set them.</li>
-    <li>The assistant conversation, kept in memory only. It is gone when you tap New chat or the app closes.</li>
+    <li>The assistant conversation, with the pictures you attached, kept in memory only. It is gone when you tap New chat or the app closes.</li>
   </ul>
   <p>Backups of your device (iCloud or a computer) include your library, history, settings, the names and websites of your
   servers, your list of downloads and imported files. Chapters downloaded from a server are left out.</p>
@@ -75,13 +76,17 @@
   straight to Anthropic:</p>
   <ul>
         <li>Your messages to the assistant.</li>
-    <li>Your library: titles (including the names of files you imported), categories, what you've read, where you stopped and when.</li>
+    <li>The pictures you attach. Birdy Manga makes them smaller and leaves out hidden details, such as where a photo was taken. Everything that can be seen in a picture is sent, also a login or key, so check what it shows.</li>
+    <li>Your library: titles (including the names of files and folders you imported), categories, reading direction, whether new chapters download by themselves, what you've read, where you stopped and when.</li>
     <li>The names and kinds of your sources and the server they're on (such as 192.168.1.20, never the full link), the names of their catalogs and libraries, how many titles they have, and the titles, chapter lists, covers and pages it looks up in them.</li>
-    <li>Whether a source you connect can be reached and accepts your login, and if not, why. The user name and password you type in the Connect form are never sent.</li>
-    <li>Your downloads: which chapters are saved, waiting or failed and why, and the space they use. Also today's date.</li>
-    <li>Whether you agreed when the app asks before it removes a source or deletes or cancels downloads.</li>
+    <li>Whether a source you connect can be reached, how fast it answers and if it accepts your login, and if not, why. The user name and password you type in the Connect form are never sent.</li>
+    <li>Your downloads: which chapters are saved, waiting or failed and why (such as no Wi-Fi), and the space they use. Also today's date.</li>
+    <li>Whether you agreed when the app asks before it removes a source or a title, deletes or cancels downloads, or downloads many chapters. Also when you close the Connect form, stop a reply or undo something the assistant did.</li>
     <li>Pages of files you imported, only if you turn that on in Settings.</li>
   </ul>
+  <p>This list is for version 1.2. Version 1.1 sends less: it has no pictures, reading direction or Undo in the assistant.</p>
+  <p>The app sees only the pictures you choose or paste, never the rest of your photo library. As long as a conversation goes on,
+  each new message sends all of it to Anthropic again, with its pictures.</p>
   <p>What you read incognito is not saved, so it is not sent. How much free space your device has is never sent. You can withdraw
   permission in Settings › Assistant; the assistant then sends nothing more. Anthropic handles what it receives, including how long it
   keeps it, under <a href="https://www.anthropic.com/legal/privacy">its own privacy policy</a>. Its
