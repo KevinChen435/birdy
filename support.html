@@ -42,7 +42,7 @@
 <body>
 <main>
   <h1>Support</h1>
-  <p class="meta">Birdy for iPhone, for invited testers</p>
+  <p class="meta">Birdy for iPhone and iPad</p>
 
   <h2>Contact</h2>
   <div class="card">
@@ -56,23 +56,61 @@
   <h2>Common questions</h2>
 
   <div class="card">
-    <h3>What do I need to use Birdy?</h3>
-    <p>An account with Real-Debrid or Torbox, and its API token, entered in Settings. Birdy comes with no content
-    and no content sources: you add the links and the addons you want, and you are responsible for having the right
-    to download them.</p>
+    <h3>Why is the app empty?</h3>
+    <p>Birdy comes with no videos, no list of films and no sources. You add a link to a file, a source, or your own Real-Debrid or
+    Torbox account. Download only what you have the right to.</p>
+  </div>
+
+  <div class="card">
+    <h3>What is a source?</h3>
+    <p>A server that lists videos in an open addon format. You add one in Settings by pasting its link, which usually ends in
+    manifest.json, or a link to a list of sources that ends in sources.json. Its titles then show up in Discover. We do not
+    provide or recommend any.</p>
+  </div>
+
+  <div class="card">
+    <h3>What are Real-Debrid and Torbox?</h3>
+    <p>Download services by other companies, which sell their own accounts. Birdy is not affiliated with them and does not need
+    them. If you have an account, connect it in Settings: Real-Debrid with a code you confirm on its website, Torbox with
+    your API token. In Downloads, tap + and choose Files in your account to
+    download what is finished there.</p>
+  </div>
+
+  <div class="card">
+    <h3>How do I download from a link?</h3>
+    <p>In Downloads, tap + and choose Add by link. Paste a direct link to a video file, one that starts with https://. Links from
+    file hosts need your own Real-Debrid account, and work if Real-Debrid supports the host.</p>
+  </div>
+
+  <div class="card">
+    <h3>Can I use magnet links or torrents?</h3>
+    <p>No. Birdy takes no magnet links, adds no torrents, and leaves out what a source offers only as a torrent. What Real-Debrid or
+    Torbox has already finished in your own account can be downloaded.</p>
+  </div>
+
+  <div class="card">
+    <h3>A title has no files</h3>
+    <p>None of your sources offers a file for it that Birdy can download. Some sources only list titles, and some
+    files are web pages or torrents, which Birdy can't use.</p>
+  </div>
+
+  <div class="card">
+    <h3>A download waits or fails</h3>
+    <p>Check your connection, the free space on your device and, if Wi-Fi only is on in Settings, that you are on Wi-Fi. A link can
+    also have expired: start the download again from the title or from your account. If Real-Debrid or Torbox has blocked a file after a
+    copyright complaint, Birdy stops and does not look for it elsewhere.</p>
+  </div>
+
+  <div class="card">
+    <h3>How do I get subtitles?</h3>
+    <p>Birdy shows the ones inside a video file. To look up others, add a source that offers subtitles.</p>
   </div>
 
   <div class="card">
     <h3>The assistant does not answer</h3>
     <p>The assistant is optional. It needs your own Anthropic API key (Settings › Assistant, then Test key), and your
-    permission to send your messages to Anthropic. You can withdraw that permission in the same place.</p>
-  </div>
-
-  <div class="card">
-    <h3>A download waits or fails</h3>
-    <p>If Real-Debrid does not have the file yet, it fetches it first and Birdy waits. From Torbox, Birdy only
-    takes files Torbox already has. If the service has
-    blocked a file after a copyright complaint, Birdy stops and does not look for it elsewhere.</p>
+    permission to send your messages to Anthropic. Anthropic bills its use to you. You can withdraw that permission in the same
+    place.</p>
   </div>
 
   <div class="card">
@@ -87,6 +125,12 @@
     <a href="https://code.videolan.org/videolan/VLCKit" rel="noreferrer">code.videolan.org/videolan/VLCKit</a>,
     and you can also ask for a copy at the address above.</p>
   </div>
+
+  <h2>For invited testers</h2>
+  <p class="note">If you have Birdy from a TestFlight invitation, your app calls sources addons, and some are installed from the
+  start. Magnet links go through Real-Debrid or Torbox. If Real-Debrid does not have a file yet, it fetches it first and Birdy
+  waits; from Torbox, Birdy only takes files Torbox already has. For a file Real-Debrid has blocked, this edition also asks
+  Torbox.</p>
 
   <footer>Birdy · <a href="privacy.html">Privacy Policy</a></footer>
 </main>

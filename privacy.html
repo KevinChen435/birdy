@@ -43,50 +43,104 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Birdy for iPhone, for invited testers · Last updated 22 December 2026</p>
+  <p class="meta">Birdy for iPhone and iPad · Last updated 24 December 2026</p>
   <p>Birdy Offline Player and Birdy Manga are separate apps with their own pages:
   <a href="player-privacy.html">Birdy Offline Player</a>, <a href="manga-privacy.html">Birdy Manga</a>.</p>
 
-  <p>Birdy downloads videos through your own cloud download accounts and plays them offline. This page says what
-  the app keeps, what it sends, and to whom. In short: Birdy has no accounts, its developer runs no server that
-  receives your data, and there is no analytics or tracking.</p>
+  <p>Birdy downloads videos and plays them offline. It gets them from links and sources you add, and from your own
+  Real-Debrid or Torbox account if you connect one. This page says what the app keeps, what it sends, and to whom. In
+  short: Birdy has no accounts of its own, its developer receives nothing from the app, and there is no analytics or
+  tracking.</p>
+  <p class="note">This page describes the App Store edition. The test edition, which a few invited people have through TestFlight,
+  does some things differently. They are listed <a href="#testers">at the end</a>.</p>
 
   <h2>What stays on your device</h2>
   <ul>
     <li><strong>Your keys and tokens</strong> (Anthropic, Real-Debrid, Torbox) are kept in the iOS Keychain, on
       this device only. They are not included in backups and are never sent to the developer.</li>
-    <li><strong>Your settings, your list of addons, your downloads and watch progress (also of titles you streamed),
+    <li><strong>Your settings, your list of sources, your downloads and watch progress (also of titles you streamed),
       My List, the shows you follow, your last few searches and the waiting requests</strong> are stored in the app on
       your device and are included in device backups.</li>
     <li><strong>Downloaded videos and subtitles</strong> are stored on your device too, where you can see them in the
       Files app; they are not included in backups.</li>
-    <li><strong>Addons set up with a key.</strong> If you add a configured addon, its address can contain your debrid
-      key; Birdy keeps such an address in the iOS Keychain, on this device only, like your keys. The file links it
+    <li><strong>Source links that contain a key.</strong> The link of a source can hold a key or settings of yours.
+      Birdy keeps such an address in the iOS Keychain, on this device only, like your keys. The file links it
       gives can contain that key as well. Birdy keeps those links with your downloads and waiting requests, and they
       are included in device backups.</li>
     <li><strong>Your latest assistant conversation</strong> is saved in the app on your device, so it is still
-      there when you reopen Birdy, and it is included in device backups. It is deleted when you tap New chat or remove
-      the app; withdrawing permission does not delete it. While you use the assistant, each new message sends the whole
-      conversation to Anthropic again. It is never sent to the developer.</li>
+      there when you reopen Birdy, and it is included in device backups. The pictures you attached are saved beside it
+      and are not included in backups. All of it is deleted when you tap New chat or remove the app; withdrawing
+      permission does not delete it. While you use the assistant, each new message sends the whole conversation to
+      Anthropic again, with its pictures. It is never sent to the developer.</li>
   </ul>
 
   <h2>What is sent, and to whom</h2>
-  <p>Birdy talks directly to the services you set up. Each of them handles what it receives under its own privacy
-  policy.</p>
+  <p>Birdy talks directly to the services and sources you set up, and to nobody before that. Like any server you connect to, each
+  of them sees your IP address. Each handles what it receives under its own privacy policy.</p>
 
   <div class="card">
-    <h3>Anthropic (the assistant), only after you allow it</h3>
+    <h3>Real-Debrid (optional)</h3>
+    <p>A download service you can have your own account with. Birdy contacts it only if you sign in from Settings. You do that on
+    Real-Debrid's own website, with a code Birdy shows you; Birdy never sees your password. Real-Debrid then gives Birdy a token
+    for your account. It is sent to Real-Debrid with each request and to nobody else, and Birdy renews it there from time to
+    time. Birdy then:</p>
+    <ul>
+      <li>asks for your account details, to show your name, plan and days left;</li>
+      <li>reads the list of finished torrents in your account, the files Real-Debrid has already fetched for you, when you
+        open Files in your account, and asks for the link of a file you download from it;</li>
+      <li>reads the latest entries of your download history when you open Birdy, to offer you new files. This is on from the
+        start; you can switch it off in Settings › Real-Debrid inbox, and the history is then read only when you open it
+        yourself;</li>
+      <li>asks which file hosts Real-Debrid supports, and sends it a link you add or choose if it belongs to one of them. If
+        that list can't be had, Birdy asks about the link itself. Links to your own network are never sent.</li>
+    </ul>
+    <p>Birdy adds no torrents to your account and removes nothing from it. Links it asks for can show up in your Real-Debrid
+    download history. See <a href="https://real-debrid.com/privacy" rel="noreferrer">Real-Debrid's privacy policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <h3>Torbox (optional)</h3>
+    <p>Another download service you can have your own account with. Birdy contacts it only if you enter your token, which is sent
+    to Torbox with each request and to nobody else. Birdy asks for your account details, to show your email address, plan and
+    days left; it reads the list of finished torrents in your account when you open Files in your account, and asks for the link of
+    a file you download from it. It adds nothing to your account and removes nothing from it. See
+    <a href="https://torbox.app/privacy" rel="noreferrer">Torbox's privacy policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <h3>Sources you add</h3>
+    <p>A source is a server that lists videos. Birdy comes with none. When you add one, Birdy reads its description, and if you add
+    a link to a list of sources, that list. After that it asks your sources about what you browse and search for: the search words
+    and the IDs of titles and episodes. When you open a title, all sources that could have details or files for it can be asked,
+    so they can learn which title you opened. Pictures, subtitles and files are loaded from the addresses the sources give. A key
+    in the link you added goes to the source it belongs to.</p>
+    <p>For shows you follow, Birdy also asks your sources in the background whether there are new episodes.</p>
+    <p>To find subtitles, Birdy sends the title or episode ID and the video's file name and size to the sources you added that
+    offer subtitles. It does this automatically for new downloads with a known title; you can switch that off in
+    Settings › Subtitles.</p>
+  </div>
+
+  <div class="card">
+    <h3>Direct links</h3>
+    <p>When you add a direct link, the file is downloaded or streamed from the site in that link. If you signed in to Real-Debrid, see above for when the link goes to Real-Debrid first.</p>
+  </div>
+
+  <div class="card">
+        <h3>Anthropic (the assistant), only after you allow it</h3>
     <p>The assistant is optional and uses Claude, an AI model made by Anthropic. Before the first message, Birdy
     asks your permission. Only if you tap Allow does it send Anthropic:</p>
     <ul>
       <li>your messages to the assistant, including any links you paste. Keys and tokens Birdy recognises are taken out
-        first (not yet in version 1.0, which sends a message as you typed it);</li>
-      <li>what the assistant looks up in Birdy to answer you: your library and downloads (names, sizes, progress,
-        whether you have watched them), the shows you follow, your Real-Debrid account name, plan and days left (version 1.0
-        also the plan's end date),
-        which addons are installed (name and website, never the full link), whether a Real-Debrid or Torbox token
-        is set (never the token), and search and stream results from your addons;</li>
-      <li>your download preferences (such as preferred quality, largest file and subtitle languages) and today's
+        first;</li>
+      <li>the pictures you attach. Birdy sees only the pictures you choose or paste, never the rest of your photo library.
+        Before a picture is sent, Birdy makes it anew on your device: smaller, and without hidden details such as where a
+        photo was taken. Birdy can't take a key out of a picture, so check what it shows;</li>
+      <li>what the assistant looks up in Birdy to answer you: your library and downloads (names, sizes, progress and
+        whether you've watched them), the shows you follow, your Real-Debrid account name, plan and days left,
+        the names, sizes and dates of the finished files in your Real-Debrid and Torbox accounts when you ask about them,
+        which sources you have added (name and website, never the full link), whether a Real-Debrid or Torbox account is connected (never the
+        token), and search results from your sources, including the files they offer for a title;</li>
+      <li>your preferences (such as preferred quality, largest file and subtitle languages) and today's
         date. The free space on your device is never sent.</li>
     </ul>
     <p>It goes straight from your device to Anthropic with your own API key, and is billed to that key. You can
@@ -95,42 +149,52 @@
     <a href="https://www.anthropic.com/legal/privacy" rel="noreferrer">Anthropic's privacy policy</a>.</p>
   </div>
 
-  <div class="card">
-    <h3>Real-Debrid and Torbox</h3>
-    <p>With the token you enter, Birdy asks these services for your account details and sends them the links and
-    magnet links you add or choose, so they can turn them into downloads. Files are downloaded or streamed from their servers.</p>
-    <p>When you open Birdy, it also reads the latest entries of your Real-Debrid download history to offer you new files.
-    This is on from the start; you can switch it off in Settings › Real-Debrid inbox, and the history is then read only
-    when you open it yourself. Birdy also reads the list of torrents in your Real-Debrid or Torbox account and
-    can remove ones it added.</p>
-  </div>
+  <h2>Sharing and AirPlay</h2>
+  <p>A video leaves the app only when you share it, open it in another app or play it on another screen. iOS hands it to where
+  you choose.</p>
 
-  <div class="card">
-    <h3>Addons you install</h3>
-    <p>Stremio addons supply catalogues, details, sources and subtitles. Birdy asks the addons you have installed
-    about what you browse and search for: the search words and the IDs of titles and episodes (for example IMDb
-    IDs). Artwork is loaded from the addresses the addons give. Birdy comes with
-    some addons already installed. They are listed in Settings › Addons, and Birdy asks them in the same way as the ones
-    you add. For shows you follow, Birdy also asks your addons in the background whether there are new episodes.</p>
-    <p>An addon's setup page can open inside the app. Anything you type there goes to that addon's website, and the page keeps no cookies or storage after you close
-    it. Birdy copies your Real-Debrid key for you to paste only when you ask it to.</p>
-  </div>
+  <h2>What is not collected</h2>
+  <ul>
+    <li>No analytics, advertising, advertising identifiers or tracking of any kind.</li>
+    <li>No crash reporting by the developer. If you choose to share analytics with app developers in your device's
+      settings, Apple may pass crash reports to the developer; that is controlled by you and Apple.</li>
+    <li>Birdy does not sell your data, and does not combine it with data from other places.</li>
+  </ul>
 
-  <div class="card">
-    <h3>Subtitles</h3>
-    <p>To find subtitles, Birdy sends the title or episode ID and the video's file name and size to the OpenSubtitles
-    addon, and to any other subtitle addon you add. It does this automatically for new downloads with a known title;
-    you can switch that off in Settings › Subtitles. Subtitle files are downloaded from the addresses the addons
-    give.</p>
-  </div>
+  <h2>Your choices and deleting your data</h2>
+  <ul>
+    <li>Withdraw the assistant's permission in Settings › Assistant.</li>
+    <li>Clear a key or token by emptying its field in Settings, and sign out of Real-Debrid there. You can also revoke
+      Birdy's access at each service (Anthropic, Real-Debrid, Torbox) at any time.</li>
+    <li>Remove a source by swiping it away in Settings.</li>
+    <li>Delete videos in Downloads.</li>
+    <li>Deleting the app deletes its files and settings on the device. iOS can keep Keychain entries after an app is
+      deleted, and Birdy would find them again if you reinstall it. To be sure no key is left, first clear the key
+      fields, sign out of Real-Debrid and remove the sources you added in Settings.</li>
+    <li>The developer holds no data of yours. For data held by Anthropic, Real-Debrid, Torbox or a source, see that service's
+      own policy, or ask it to delete the data.</li>
+  </ul>
 
+  <h2 id="testers">The test edition, for invited testers</h2>
+  <p>A few people the developer invited have this edition through TestFlight. Everything above is true for it as well, with these
+  differences. It calls sources addons.</p>
+  <ul>
+    <li><strong>Real-Debrid.</strong> You paste your API token in Settings instead of signing in with a code.</li>
+    <li><strong>Addons on the first launch.</strong> It comes with some Stremio addons already installed. They are listed in
+      Settings › Addons, and Birdy asks them in the same way as the ones you add.</li>
+    <li><strong>Subtitles.</strong> One of them is the OpenSubtitles addon. What is sent to find subtitles goes to it and
+      to any other subtitle addon you add.</li>
+    <li><strong>Setup pages.</strong> An addon's setup page can open inside the app. Anything you type there goes to that addon's
+      website, and the page keeps no cookies or storage after you close it. Birdy copies your Real-Debrid key for you to paste
+      only when you ask it to.</li>
+    <li><strong>Magnet links and torrents.</strong> Birdy sends the ones you add or choose to Real-Debrid or Torbox, so they can
+      turn them into downloads. It reads the list of torrents in your account and can remove ones it added.</li>
+    <li><strong>Built-in keys.</strong> A build can carry keys of the developer's for Real-Debrid, Torbox and Anthropic. While you
+      have not entered your own, requests to these services are made with those. The accounts they belong to are the
+      developer's, who can see there what was requested, such as the files in the download history.</li>
+  </ul>
   <div class="card">
-    <h3>Direct links</h3>
-    <p>When you add a direct download link, the file is downloaded from the site in that link.</p>
-  </div>
-
-  <div class="card">
-    <h3>Birdy on the web (optional)</h3>
+    <h3>Birdy on the web (test edition, optional)</h3>
     <p>If you link the app to Birdy on the web, the server that hosts the web app keeps the download requests you
     send from the web, and their progress, so the app can pick them up: the title, its poster address, the title
     and episode IDs, the sources to try and how far the download got. Sources whose address
@@ -147,27 +211,6 @@
     server cannot be reached, the app keeps the old link for up to 14 days to try again. Requests left on the server
     are then deleted after those 14 days. Nothing is stored there if you never link.</p>
   </div>
-
-  <h2>What is not collected</h2>
-  <ul>
-    <li>No analytics, advertising, advertising identifiers or tracking of any kind.</li>
-    <li>No crash reporting by the developer. If you choose to share analytics with app developers in your device's
-      settings, Apple may pass crash reports to the developer; that is controlled by you and Apple.</li>
-    <li>Birdy does not sell or share your data, and does not combine it with data from other sources.</li>
-  </ul>
-
-  <h2>Your choices and deleting your data</h2>
-  <ul>
-    <li>Withdraw the assistant's permission in Settings › Assistant.</li>
-    <li>Clear a key or token by emptying its field in Settings. You can also revoke keys at each service
-      (Anthropic, Real-Debrid, Torbox) at any time.</li>
-    <li>Remove an addon by swiping it away in Settings.</li>
-    <li>If your version of Birdy is linked to Birdy on the web, unlink it in Settings, and in the web app.</li>
-    <li>Deleting the app deletes its files and settings on the device. iOS can keep Keychain entries after an app is
-      deleted, and Birdy would find them again if you reinstall it. To be sure no key is left, first clear the key
-      fields and remove the addons you added in Settings.</li>
-    <li>For data held by Anthropic, Real-Debrid, Torbox or an addon, see that service's own policy.</li>
-  </ul>
 
   <h2>Children</h2>
   <p>Birdy is not directed at children and does not knowingly collect information from them.</p>
