@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Birdy Notify: Support</title>
+<style>
+  :root {
+    --accent: #a49cff; --bg: #000; --card: #1c1c1e; --label: #fff;
+    --secondary: rgba(235, 235, 245, 0.6); --separator: rgba(84, 84, 88, 0.65); --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--label);
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 640px; margin: 0 auto;
+    padding: calc(env(safe-area-inset-top, 0px) + 32px) calc(env(safe-area-inset-right, 0px) + 20px)
+             calc(env(safe-area-inset-bottom, 0px) + 48px) calc(env(safe-area-inset-left, 0px) + 20px);
+  }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 700; margin: 0 0 6px; letter-spacing: 0.2px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 32px 0 10px; }
+  p, li { color: var(--label); }
+  .meta { color: var(--secondary); font-size: 15px; margin: 0 0 24px; }
+  .card { background: var(--card); border-radius: var(--radius); padding: 14px 16px; margin: 12px 0; }
+  .card h3 { font-size: 17px; font-weight: 600; margin: 0 0 6px; }
+  .card p { margin: 6px 0 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { color: var(--secondary); font-size: 15px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 0.5px solid var(--separator); color: var(--secondary); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Support</h1>
+  <p class="meta">Birdy Notify for iPhone</p>
+  <h2>Contact</h2>
+  <div class="card"><p>For help, bug reports or privacy questions, write to:</p><p class="contact"><a href="mailto:kevinchen435@gmail.com">kevinchen435@gmail.com</a></p>
+  <p class="note">Please include your iPhone model, its iOS version and the app version (at the end of Settings).</p></div>
+  <h2>Common questions</h2>
+  <div class="card"><h3>My notes don't show up</h3><p>Open Settings › Notifications › Birdy Notify. Turn on Allow Notifications, and choose Lock Screen and Notification Center. If Scheduled Summary is on, choose Immediate Delivery for Birdy Notify.</p></div>
+  <div class="card"><h3>Where do I find my notes?</h3><p>Swipe down from the top of the screen to open Notification Center. New notes are on the Lock Screen too; swipe up there to see older ones.</p></div>
+  <div class="card"><h3>What happens when I clear a note?</h3><p>It leaves Notification Center but stays in the app under Not showing. Swipe right on it there and tap Show Again. To have cleared notes come back by themselves, turn on Settings › Keep notes until done in the app. If you clear many at once, some may come back only when you open the app.</p></div>
+  <div class="card"><h3>How do I finish a note?</h3><p>Touch and hold the notification and tap Done, or swipe left on the note in the app. That deletes the note. Right after you do it in the app, you can tap Undo.</p></div>
+  <div class="card"><h3>How do I change a note?</h3><p>Tap it in the app or tap its notification. To add to it without opening the app, touch and hold the notification and tap Add a Line.</p></div>
+  <div class="card"><h3>My notes are missing after a restart</h3><p>Open the app. The notes are still in it. If Keep notes until done is on, they go back into Notification Center. If not, tap Show Again.</p></div>
+  <div class="card"><h3>Can I add a note without opening the app?</h3><p>Yes, with Siri or the Shortcuts app: look for New Note under Birdy Notify. On an iPhone with an Action button you can give it that shortcut. Make one note in the app first and allow notifications when iOS asks.</p></div>
+  <div class="card"><h3>How do I hide the text on my Lock Screen?</h3><p>Open Settings › Notifications › Birdy Notify › Show Previews and choose When Unlocked.</p></div>
+  <footer><a href="notify-privacy.html">Birdy Notify privacy policy</a></footer>
+</main>
+</body>
+</html>
