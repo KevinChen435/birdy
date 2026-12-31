@@ -43,7 +43,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Birdy for iPhone and iPad · Last updated 27 December 2026</p>
+  <p class="meta">Birdy for iPhone and iPad · Last updated 31 December 2026</p>
   <p>Birdy Offline Player and Birdy Manga are separate apps with their own pages:
   <a href="player-privacy.html">Birdy Offline Player</a>, <a href="manga-privacy.html">Birdy Manga</a>.</p>
 
@@ -61,6 +61,9 @@
     <li><strong>Your settings, your list of sources, your downloads and watch progress (also of titles you streamed),
       My List, the shows you follow, your last few searches and the waiting requests</strong> are stored in the app on
       your device and are included in device backups.</li>
+    <li><strong>From version 1.4</strong>, the titles marked as watched and the episode dates of the shows you follow are
+      stored in the same way. Birdy also keeps a copy of the titles last seen in the lists on Discover, so they are there
+      without a connection; that copy is not included in backups.</li>
     <li><strong>Downloaded videos and subtitles</strong> are stored on your device too, where you can see them in the
       Files app; they are not included in backups.</li>
     <li><strong>Source links that contain a key.</strong> The link of a source can hold a key or settings of yours.
@@ -79,30 +82,33 @@
   of them sees your IP address. Each handles what it receives under its own privacy policy.</p>
 
   <div class="card">
+    <h3>Torbox (optional)</h3>
+    <p>A download service you can have your own account with. Birdy contacts it only if you enter a token
+    or set one up with a setup link. The token is sent to Torbox with each request, and to nobody else unless you give it to a source on its setup page. Birdy asks for your account details, to show your email address, plan and
+    days left; it reads the list of finished torrents in your account when you open Files in your account or when the assistant looks
+    there for something you asked for, and asks for the link of a file you download from it. It adds nothing to your account and removes nothing from it. See
+    <a href="https://torbox.app/privacy" rel="noreferrer">Torbox's privacy policy</a>.</p>
+  </div>
+
+  <div class="card">
     <h3>Real-Debrid (optional)</h3>
-    <p>A download service you can have your own account with. Birdy contacts it only if you enter an API token
+    <p>Another download service you can have your own account with. Birdy contacts it only if you enter an API token
     or set one up with a setup link. The token is sent to Real-Debrid with each request, and to nobody else unless you give it to a source on its setup page. Birdy never asks for your password. Birdy then:</p>
     <ul>
       <li>asks for your account details, to show your name, plan and days left;</li>
       <li>reads the list of finished torrents in your account, the files Real-Debrid has already fetched for you, when you
         open Files in your account or when the assistant looks there for something you asked for, and asks for the link of a file you download from it;</li>
-      <li>reads the latest entries of your download history when you open Birdy, to offer you new files. This is on from the
-        start; you can switch it off in Settings › Real-Debrid inbox, and the history is then read only when you open it
+      <li>up to version 1.3, reads the latest entries of your download history when you open Birdy, to offer you new files.
+        This is on from the start; you can switch it off in Settings › Real-Debrid inbox. From version 1.4, Birdy reads them
+        by itself only while Download new files automatically is on there, to download the new ones. That is off unless you
+        switch it on, or had Download without asking on before. Otherwise the history is read only when you open it
         yourself;</li>
-      <li>asks which file hosts Real-Debrid supports, and sends it a link you add or choose if it belongs to one of them. If
+      <li>asks which file hosts Real-Debrid supports, and sends it a link that you add or choose, or that Birdy picks
+        to play or download for you, if it belongs to one of them. If
         that list can't be had, Birdy asks about the link itself. Links to your own network are never sent.</li>
     </ul>
     <p>Birdy adds no torrents to your account and removes nothing from it. Links it asks for can show up in your Real-Debrid
     download history. See <a href="https://real-debrid.com/privacy" rel="noreferrer">Real-Debrid's privacy policy</a>.</p>
-  </div>
-
-  <div class="card">
-    <h3>Torbox (optional)</h3>
-    <p>Another download service you can have your own account with. Birdy contacts it only if you enter a token
-    or set one up with a setup link. The token is sent to Torbox with each request, and to nobody else unless you give it to a source on its setup page. Birdy asks for your account details, to show your email address, plan and
-    days left; it reads the list of finished torrents in your account when you open Files in your account or when the assistant looks
-    there for something you asked for, and asks for the link of a file you download from it. It adds nothing to your account and removes nothing from it. See
-    <a href="https://torbox.app/privacy" rel="noreferrer">Torbox's privacy policy</a>.</p>
   </div>
 
   <div class="card">
@@ -112,7 +118,14 @@
     and the IDs of titles and episodes. When you open a title, all sources that could have details or files for it can be asked,
     so they can learn which title you opened. Pictures, subtitles and files are loaded from the addresses the sources give. A key
     in the link you added goes to the source it belongs to.</p>
-    <p>For shows you follow, Birdy also asks your sources in the background whether there are new episodes.</p>
+    <p>For shows you follow, Birdy also asks your sources in the background whether there are new episodes.
+    When you stream an episode, it asks them by itself for the show's list of episodes and for files of the next one, so that
+    it can follow. If you switch on Download the next episode in Settings, it asks them for the episode after one you watched,
+    also in the background.</p>
+    <p>From version 1.4, Birdy also asks your sources by itself for details of titles you watched or marked as watched
+    lately, to suggest similar ones on Discover. When you tap Play something, it asks them about a few titles it picks, until
+    one can play. So a source can learn of titles you did not open there. When a stream stops for good, Birdy asks your
+    sources for others of the same title and tries them by itself.</p>
     <p>To find subtitles, Birdy sends the title or episode ID and the video's file name and size to the sources you added that
     offer subtitles. It does this automatically for new downloads with a known title; you can switch that off in
     Settings › Subtitles.</p>
@@ -133,6 +146,9 @@
     sight, and again when you add the source anew or replace the token. If a setup link adds the source, the app says before
     you tap Set up that its website gets the token. The website then has your token and can use your account. The link that comes
     out of the page can hold the token. Birdy keeps it in the Keychain and sends it to that source with each request.</p>
+    <p>From version 1.4: if your sources have your Real-Debrid token and you also save the token of a Torbox account with a
+    paid plan, Birdy asks once whether they should use Torbox. It names each website first. If you say yes, each of them gets
+    your Torbox token.</p>
   </div>
 
   <div class="card">
@@ -190,6 +206,8 @@
       (Anthropic, Real-Debrid, Torbox) at any time.</li>
     <li>Remove a source: swipe it away in Settings, then tap Remove.</li>
     <li>Delete videos in Downloads.</li>
+    <li>From version 1.4: to make Birdy forget what you streamed or marked as watched, tap Clear watched history in
+      Settings, under Playback. Downloads keep their marks and places.</li>
     <li>Deleting the app deletes its files and settings on the device. iOS can keep Keychain entries after an app is
       deleted, and Birdy would find them again if you reinstall it. To be sure no key is left, first clear the key
       fields and remove the sources you added in Settings.</li>
@@ -204,9 +222,14 @@
     <li><strong>Addons on the first launch.</strong> It comes with some Stremio addons already installed. They are listed in
       Settings › Addons, and Birdy asks them in the same way as the ones you add.</li>
     <li><strong>Subtitles.</strong> One of them is the OpenSubtitles addon. What is sent to find subtitles goes to it and
-      to any other subtitle addon you add.</li>
-    <li><strong>Magnet links and torrents.</strong> Birdy sends the ones you add or choose to Real-Debrid or Torbox, so they can
-      turn them into downloads. It reads the list of torrents in your account and can remove ones it added.</li>
+      to any other subtitle addon you add. From version 1.4, Birdy also looks for subtitles while you stream a title, with
+      the same switch in Settings › Subtitles.</li>
+    <li><strong>Magnet links and torrents.</strong> Birdy sends the ones you add or choose to Torbox, and to Real-Debrid if
+      Torbox doesn't have the file or can't get it. (Up to version 1.3, Real-Debrid is asked first.) From version 1.4 it can
+      add a torrent to your Torbox account that Torbox first has to fetch. It reads the list of torrents in your accounts, and
+      the list of those waiting at Torbox, and can remove ones it added. When Real-Debrid says a file
+      is blocked, Birdy can add one freely licensed film to your Real-Debrid account for a moment, to see whether everything is
+      refused there, and removes it again.</li>
     <li><strong>Built-in keys.</strong> A build can carry keys of the developer's for Real-Debrid, Torbox and Anthropic. While you
       have not entered your own, requests to these services are made with those. The accounts they belong to are the
       developer's, who can see there what was requested, such as the files in the download history.</li>
