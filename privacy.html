@@ -43,7 +43,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Birdy for iPhone and iPad · Last updated 31 December 2026</p>
+  <p class="meta">Birdy for iPhone and iPad · Last updated 1 January 2027</p>
   <p>Birdy Offline Player and Birdy Manga are separate apps with their own pages:
   <a href="player-privacy.html">Birdy Offline Player</a>, <a href="manga-privacy.html">Birdy Manga</a>.</p>
 
@@ -56,14 +56,16 @@
 
   <h2>What stays on your device</h2>
   <ul>
-    <li><strong>Your keys and tokens</strong> (Anthropic, Real-Debrid, Torbox) are kept in the iOS Keychain, on
-      this device only. They are not included in backups and are never sent to the developer.</li>
+    <li><strong>Your keys and tokens</strong> (Anthropic, Real-Debrid, Torbox, and from version 1.5 those of the other AI
+      services you use) are kept in the iOS Keychain, on this device only. They are not included in backups and are never sent to the developer.</li>
     <li><strong>Your settings, your list of sources, your downloads and watch progress (also of titles you streamed),
       My List, the shows you follow, your last few searches and the waiting requests</strong> are stored in the app on
       your device and are included in device backups.</li>
     <li><strong>From version 1.4</strong>, the titles marked as watched and the episode dates of the shows you follow are
       stored in the same way. Birdy also keeps a copy of the titles last seen in the lists on Discover, so they are there
       without a connection; that copy is not included in backups.</li>
+    <li><strong>From version 1.5</strong>, your settings also hold the AI service and model you chose, the address of an AI
+      server of your own, and which services you allowed to get your messages.</li>
     <li><strong>Downloaded videos and subtitles</strong> are stored on your device too, where you can see them in the
       Files app; they are not included in backups.</li>
     <li><strong>Source links that contain a key.</strong> The link of a source can hold a key or settings of yours.
@@ -74,7 +76,7 @@
       there when you reopen Birdy, and it is included in device backups. The pictures you attached are saved beside it
       and are not included in backups. All of it is deleted when you tap New chat or remove the app; withdrawing
       permission does not delete it. While you use the assistant, each new message sends the whole conversation to
-      Anthropic again, with its pictures. It is never sent to the developer.</li>
+      Anthropic again, with its pictures, or from version 1.5 to the AI service you chose. It is never sent to the developer.</li>
   </ul>
 
   <h2>What is sent, and to whom</h2>
@@ -158,15 +160,22 @@
     nothing until you tap Set up. The keys are then kept in the Keychain, and the addons are added as if you had added them
     yourself. Anyone who has a link can read what is in it, and so can the service you send it with. A link with a
     Real-Debrid or Torbox token lets anyone who has it use that account.</p>
+    <p>From version 1.5, a setup link can also choose the assistant's AI service and model, and hold the address of an AI
+    server and a key for the service. The app shows the service, the server's address, the model and whether there is a key
+    before you tap Set up. A link never gives permission: Birdy still asks you before your messages go there.</p>
     <p>If a token or key in a link is somebody else's, Birdy works with their account: you see its name or email address and
     its files, they can see in it what you downloaded, and the assistant's use is billed to their key. If you allow the
-    assistant, that Real-Debrid account name and those file names can also be sent to Anthropic.</p>
+    assistant, that Real-Debrid account name and those file names can also be sent to Anthropic, or from version 1.5 to the AI service
+    the assistant uses.</p>
   </div>
 
   <div class="card">
-        <h3>Anthropic (the assistant), only after you allow it</h3>
-    <p>The assistant is optional and uses Claude, an AI model made by Anthropic. Before the first message, Birdy
-    asks your permission. Only if you tap Allow does it send Anthropic:</p>
+        <h3>The assistant's AI service, only after you allow it</h3>
+    <p>The assistant is optional. Up to version 1.4 it uses Claude, an AI model made by Anthropic. From version 1.5 you choose
+    the service in Settings › Assistant: Claude (Anthropic), DeepSeek, OpenRouter, or a server of your own. It
+    stays Claude until you choose another, or a setup link does after you tap Set up.</p>
+    <p>Before the first message to a service, Birdy asks your permission and names the service. Each service needs a
+    permission of its own, and so does each address of a server of your own. Only if you tap Allow does Birdy send that service:</p>
     <ul>
       <li>your messages to the assistant, including any links you paste. Keys and tokens Birdy recognises are taken out
         first;</li>
@@ -181,10 +190,34 @@
       <li>your preferences (such as preferred quality, largest file and subtitle languages) and today's
         date. The free space on your device is never sent.</li>
     </ul>
-    <p>It goes straight from your device to Anthropic with the API key saved in Birdy, and is billed to that key. You can
-    withdraw permission at any time in Settings › Assistant; the assistant then sends nothing more. The Test key button
-    in Settings sends Anthropic only your API key, to check that it works. See
-    <a href="https://www.anthropic.com/legal/privacy" rel="noreferrer">Anthropic's privacy policy</a>.</p>
+    <p>It goes straight from your device to the service with the API key saved in Birdy for it, and is billed to that key. The
+    other services get nothing. You can withdraw permission at any time in Settings › Assistant, from version 1.5 for each
+    service by itself; the assistant then sends that service nothing more. The Test key button in Settings sends the service
+    only your API key, to check that it works. From version 1.5, Test server and Show all models do the same. They work before
+    you gave permission, because no message is sent.</p>
+    <p>From version 1.5, a conversation is not passed on to another service. If you change the service, or the model of a
+    service other than Anthropic, you have to start a new chat. If a message of yours has no answer yet, Birdy can take it
+    along, with its pictures and a short note of what the assistant already did for it. Birdy tells you who gets it
+    before you confirm the new chat.</p>
+  </div>
+
+  <div class="card">
+    <h3>Who the AI services are</h3>
+    <p>What happens to your messages there is up to the service you choose:</p>
+    <ul>
+      <li><strong>Claude</strong> is made by Anthropic. See
+        <a href="https://www.anthropic.com/legal/privacy" rel="noreferrer">Anthropic's privacy policy</a>.</li>
+      <li><strong>DeepSeek</strong> (from version 1.5). Its privacy policy says that it stores personal data in China and may use
+        it to train its models. Birdy says so before you allow it. See
+        <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noreferrer">DeepSeek's privacy
+        policy</a>.</li>
+      <li><strong>OpenRouter</strong> (from version 1.5) passes what it gets on to the company that runs the model you choose.
+        See <a href="https://openrouter.ai/privacy" rel="noreferrer">OpenRouter's privacy policy</a>, and that
+        company's.</li>
+      <li><strong>A server of your own</strong> (from version 1.5). Whoever runs the server at the address you enter gets what is
+        sent. An address with http:// works only on your own network, and others on that network could read what is sent.
+        Use https:// if the server has it.</li>
+    </ul>
   </div>
 
   <h2>Sharing and AirPlay</h2>
@@ -201,9 +234,12 @@
 
   <h2>Your choices and deleting your data</h2>
   <ul>
-    <li>Withdraw the assistant's permission in Settings › Assistant.</li>
-    <li>Clear a key or token: empty its field in Settings, tap Done on the keyboard, then Remove. You can also revoke keys at each service
-      (Anthropic, Real-Debrid, Torbox) at any time.</li>
+    <li>Withdraw the assistant's permission in Settings › Assistant. From version 1.5, every service you allowed is listed
+      there by name, also when you use another one now.</li>
+    <li>Clear a key or token: empty its field in Settings, tap Done on the keyboard, then Remove. From
+      version 1.5 each AI service has its own key: choose the service first to see its field. For an AI server whose
+      address you have changed since, tap Forget, which removes its key, its model and your permission. You can also revoke
+      keys at each service at any time.</li>
     <li>Remove a source: swipe it away in Settings, then tap Remove.</li>
     <li>Delete videos in Downloads.</li>
     <li>From version 1.4: to make Birdy forget what you streamed or marked as watched, tap Clear watched history in
@@ -211,7 +247,7 @@
     <li>Deleting the app deletes its files and settings on the device. iOS can keep Keychain entries after an app is
       deleted, and Birdy would find them again if you reinstall it. To be sure no key is left, first clear the key
       fields and remove the sources you added in Settings.</li>
-    <li>The developer holds no data of yours. For data held by Anthropic, Real-Debrid, Torbox or a source, see that service's
+    <li>The developer holds no data of yours. For data held by an AI service, Real-Debrid, Torbox or a source, see that service's
       own policy, or ask it to delete the data.</li>
   </ul>
 
@@ -230,6 +266,9 @@
       the list of those waiting at Torbox, and can remove ones it added. When Real-Debrid says a file
       is blocked, Birdy can add one freely licensed film to your Real-Debrid account for a moment, to see whether everything is
       refused there, and removes it again.</li>
+    <li><strong>Google Gemini.</strong> From version 1.5, the assistant can use this service too, after you allow it. With a
+      free key, Google may use what is sent to improve its products, and people may read it. See
+      <a href="https://policies.google.com/privacy" rel="noreferrer">Google's privacy policy</a>.</li>
     <li><strong>Built-in keys.</strong> A build can carry keys of the developer's for Real-Debrid, Torbox and Anthropic. While you
       have not entered your own, requests to these services are made with those. The accounts they belong to are the
       developer's, who can see there what was requested, such as the files in the download history.</li>

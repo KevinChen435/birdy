@@ -42,7 +42,7 @@
 <body>
 <main>
   <h1>Support</h1>
-  <p class="meta">Birdy for iPhone and iPad</p>
+  <p class="meta">Birdy for iPhone and iPad · Last updated 1 January 2027</p>
 
   <h2>Contact</h2>
   <div class="card">
@@ -83,7 +83,8 @@
     <p>From version 1.2. A link that adds addons (called sources in the App Store edition), a Real-Debrid token, a Torbox
     token, an Anthropic API key for the assistant, or any of them, so nobody has to type them or add the addons one by one.
     Open it on your iPhone or iPad, tap Open in Birdy, check what it holds, then tap Set up. Only use links from people you
-    know. If nothing opens, update the app.</p>
+    know. If nothing opens, update the app. From version 1.5, a link can also choose the assistant's AI service and model, with
+    a key for it or the address of an AI server.</p>
   </div>
 
   <div class="card">
@@ -114,8 +115,16 @@
   <div class="card">
     <h3>A download waits or fails</h3>
     <p>Check your connection, the free space on your device and, if Wi-Fi only is on in Settings, that you are on Wi-Fi. A link can
-    also have expired: start the download again from the title or from your account. If Real-Debrid or Torbox has blocked a file after a
+    also have expired: start the download again from the title or from your account. From
+    version 1.5, when a link has expired and Real-Debrid or Torbox is busy or you are offline, Birdy tries again later by
+    itself. If Real-Debrid or Torbox has blocked a file after a
     copyright complaint, Birdy stops and does not look for it elsewhere.</p>
+  </div>
+
+  <div class="card">
+    <h3>Why is there no notification when a download finishes?</h3>
+    <p>From version 1.5, Birdy no longer sends one. If Notifications is on in Settings, it tells you when a download stops and
+    when there are new episodes of shows you follow.</p>
   </div>
 
   <div class="card">
@@ -126,9 +135,36 @@
 
   <div class="card">
     <h3>The assistant does not answer</h3>
-    <p>The assistant is optional. It needs your own Anthropic API key (Settings › Assistant, then Test key), and your
-    permission to send your messages to Anthropic. Anthropic bills its use to you. You can withdraw that permission in the same
-    place.</p>
+    <p>The assistant is optional. Up to version 1.4 it needs your own Anthropic API key (Settings › Assistant, then Test key),
+    and your permission to send your messages to Anthropic. Anthropic bills its use to you. You can withdraw that permission in
+    the same place.</p>
+    <p>From version 1.5 it needs the same for the AI service you chose: its key, a model, and your permission. If Birdy
+    says that the chat is with another service, start a new chat. If it says that the model can't use tools, pick
+    another model.</p>
+  </div>
+
+  <div class="card">
+    <h3>Which AI services can the assistant use?</h3>
+    <p>From version 1.5: Claude (Anthropic), DeepSeek, OpenRouter, or a server of your own. Choose one under
+    Settings › Assistant › Service, paste your API key for it, and tap Model. For OpenRouter, tap Show all
+    models there and pick one. Each service keeps its own key, model and permission, and bills its use to you.</p>
+    <p>DeepSeek's privacy policy says that it stores personal data in China and may use it to train its models.
+    OpenRouter passes your messages on to the company that runs the model you choose. More is in <a href="privacy.html">the privacy
+    policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <h3>How do I use an AI server of my own?</h3>
+    <p>From version 1.5. Under Settings › Assistant › Service, choose Other and enter the server's address, for example
+    192.168.1.20:11434. Choose its format, OpenAI or Anthropic, add a key if the server needs one, and pick a model that can use
+    tools. Test server tells you whether it answers. An address with http:// works only on your own network.</p>
+  </div>
+
+  <div class="card">
+    <h3>I can't add a picture to a message</h3>
+    <p>From version 1.5. The model you chose may not see pictures; tap the picture button and Birdy says why. If you know that
+    the model can, turn on This model can see pictures in Settings › Assistant. Birdy shows that switch only when it can't
+    tell by itself.</p>
   </div>
 
   <div class="card">
