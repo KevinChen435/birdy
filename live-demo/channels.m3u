@@ -1,0 +1,13 @@
+#EXTM3U url-tvg="https://kevinchen435.github.io/birdy/live-demo/guide.xml"
+#EXTINF:-1 tvg-id="sport1" tvg-chno="1" tvg-logo="https://kevinchen435.github.io/birdy/live-demo/logos/sport1.png" group-title="Sport",Sample Sport 1 HD
+https://kevinchen435.github.io/birdy/live-demo/streams/sport1-hd.m3u8
+#EXTINF:-1 tvg-id="sport1" tvg-chno="2" tvg-logo="https://kevinchen435.github.io/birdy/live-demo/logos/sport1.png" group-title="Sport",Sample Sport 1 SD
+https://kevinchen435.github.io/birdy/live-demo/streams/sport1-sd.m3u8
+#EXTINF:-1 tvg-id="sport2" tvg-chno="3" tvg-logo="https://kevinchen435.github.io/birdy/live-demo/logos/sport2.png" group-title="Sport",Sample Sport 2
+https://kevinchen435.github.io/birdy/live-demo/streams/sport2.m3u8
+#EXTINF:-1 tvg-id="nature" tvg-chno="4" tvg-logo="https://kevinchen435.github.io/birdy/live-demo/logos/nature.png" group-title="Nature",Sample Nature
+https://kevinchen435.github.io/birdy/live-demo/streams/nature.m3u8
+#EXTINF:-1 tvg-id="news" tvg-chno="5" tvg-logo="https://kevinchen435.github.io/birdy/live-demo/logos/news.png" group-title="News",Sample News
+https://kevinchen435.github.io/birdy/live-demo/streams/news.m3u8
+#EXTINF:-1 tvg-id="card" tvg-chno="6" tvg-logo="https://kevinchen435.github.io/birdy/live-demo/logos/card.png" group-title="Test",Sample Test Card
+https://kevinchen435.github.io/birdy/live-demo/streams/card.ts

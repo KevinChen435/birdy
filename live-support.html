@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Birdy Live: Support</title>
+<style>
+  :root {
+    --accent: #ffb04a; --bg: #000; --card: #1c1c1e; --label: #fff;
+    --secondary: rgba(235, 235, 245, 0.6); --separator: rgba(84, 84, 88, 0.65); --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--label);
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 640px; margin: 0 auto;
+    padding: calc(env(safe-area-inset-top, 0px) + 32px) calc(env(safe-area-inset-right, 0px) + 20px)
+             calc(env(safe-area-inset-bottom, 0px) + 48px) calc(env(safe-area-inset-left, 0px) + 20px);
+  }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 700; margin: 0 0 6px; letter-spacing: 0.2px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 32px 0 10px; }
+  p, li { color: var(--label); }
+  .meta { color: var(--secondary); font-size: 15px; margin: 0 0 24px; }
+  .card { background: var(--card); border-radius: var(--radius); padding: 14px 16px; margin: 12px 0; }
+  .card h3 { font-size: 17px; font-weight: 600; margin: 0 0 6px; }
+  .card p { margin: 6px 0 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { color: var(--secondary); font-size: 15px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 0.5px solid var(--separator); color: var(--secondary); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Support</h1>
+  <p class="meta">Birdy Live for iPhone and iPad</p>
+  <h2>Contact</h2>
+  <div class="card"><p>For help, bug reports, privacy questions or a copy of the open-source code, write or call:</p><p class="contact"><a href="mailto:kevinchen435@gmail.com">kevinchen435@gmail.com</a></p>
+    <p class="contact"><a href="tel:+19173848047">+1 917-384-8047</a></p>
+  <p class="note">Please include your device, its iOS version and the app version (in the app's Settings). Don't send the link of your playlist: it can hold your password.</p></div>
+  <h2>Common questions</h2>
+  <div class="card"><h3>Why is the app empty?</h3><p>Birdy Live is a player for channels you bring yourself, and it comes with none. Add a playlist link, a playlist file or a TV tuner in your home. To look around first, tap Try sample channels. They have only test pictures and made-up matches.</p></div>
+  <div class="card"><h3>Where do I get channels?</h3><p>From a TV provider or broadcaster you have a right to watch, or from a TV tuner with your own antenna or cable. Ask your provider for the link of its playlist (M3U). We don't provide, sell or recommend any channels or playlists. Only add channels you have the right to watch.</p></div>
+  <div class="card"><h3>How do I add a playlist?</h3><p>In Channels, tap + and choose Link or File. Paste the link, or choose a file that ends in .m3u or .m3u8. The link of a single stream works too. A name is optional.</p></div>
+  <div class="card"><h3>Is the password in my link safe?</h3><p>The links of your playlists are kept in the Keychain of your device. The addresses of the channels can hold the same password; they are in the app's own files. Neither is in backups, and nothing is sent to us. The password goes to the servers it is for. If a link starts with http, it is not encrypted on the way, so others on the same network could read it. Without anything in front, the app uses http: type https:// yourself if your provider offers it.</p></div>
+  <div class="card"><h3>How do I add my TV tuner?</h3><p>Tap + in Channels and choose TV tuner. It works with network tuners that offer their list of channels at home, such as HDHomeRun. Your device has to be on the same Wi-Fi. When iOS asks, allow Birdy Live to find devices on your local network. If the name doesn't work, type the tuner's IP address, such as 192.168.1.20.</p></div>
+  <div class="card"><h3>The tuner or a server at home can't be reached</h3><p>On your iPhone or iPad, open Settings › Privacy &amp; Security › Local Network and turn on Birdy Live. Check that the tuner is on and that both are on the same network.</p></div>
+  <div class="card"><h3>There are no matches</h3><p>Matches come from a TV guide (XMLTV). Many playlists bring their own. If yours doesn't, ask your provider for the link of its guide. In the app, open Settings, tap the playlist and add the link under TV guide. The app shows what the guide marks as sport, and your teams, up to eight days ahead.</p></div>
+  <div class="card"><h3>How do reminders work?</h3><p>Tap the bell next to a match, or follow a team under My teams to be reminded of all its matches in your guide. In Settings you choose how long before the start. Open the app now and then: that is when it reads the TV guide, and when it learns that a match has moved.</p></div>
+  <div class="card"><h3>A reminder didn't come</h3><p>Open Settings › Notifications › Birdy Live on your device and turn on Allow Notifications. A Focus or Scheduled Summary can hold notifications back.</p></div>
+  <div class="card"><h3>A channel doesn't answer</h3><p>It may be off the air, the link may have run out, or it may be in use on too many devices. Tap Try again. To get a new list, open Settings in the app, tap the playlist and choose Load again. If it still doesn't play, ask your provider.</p></div>
+  <div class="card"><h3>There is no Picture in Picture or AirPlay button</h3><p>They are there for channels iOS can play itself (HLS, often with .m3u8 in the link). Other channels play inside the app and stop when you leave it, and so do channels whose playlist asks for a special User-Agent or Referer. They go on when you come back.</p></div>
+  <div class="card"><h3>Does the sound go on when I leave the app?</h3><p>For the same channels, yes: the picture moves to Picture in Picture, or the sound goes on with controls on the Lock Screen. Close the player to stop it.</p></div>
+  <div class="card"><h3>Can I go back in a match, or record it?</h3><p>You can go back as far as the channel's server allows; many allow nothing. The app doesn't record or download.</p></div>
+  <div class="card"><h3>How do I hide scores?</h3><p>Turn on Settings › Hide scores. It takes results such as 2-1 out of the texts of the TV guide, also in reminders. Results written in another way, such as in words, can stay. It can't hide what a channel shows in its picture.</p></div>
+  <div class="card"><h3>Some entries of my playlist are missing</h3><p>Files of films and episodes are left out: this app is for live channels. Copy-protected channels of a tuner are left out too, as only the maker's own app can play them.</p></div>
+  <div class="card"><h3>My playlists are missing on my new device</h3><p>Their links can hold passwords, so they are kept on one device only and are not in backups. Add them again and choose your favorites again. Your teams can come with a backup.</p></div>
+  <div class="card"><h3>Open-source software</h3><p>Birdy Live plays channels iOS can't with MobileVLCKit by VideoLAN, under the GNU LGPL 2.1. The license and the address of its source code are in Settings › Licenses.</p></div>
+  <footer><a href="live-privacy.html">Birdy Live privacy policy</a></footer>
+</main>
+</body>
+</html>
